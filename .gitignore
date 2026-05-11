@@ -1,0 +1,25 @@
+/node_modules
+/dist
+dist
+.scannerwork
+sonarqube/extensions
+sonarqube/data
+sonarqube/logs
+/src/logs
+/src/uploads
+/cooptalite
+/Cooptalite
+/cooptaliteBuild
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+tache-1-Cooptalite.py
+tache-2-Cooptalite.py
+code-cv-cooptalite.py
+
+# IDE
+.vscode/
+.idea/
+*.swp

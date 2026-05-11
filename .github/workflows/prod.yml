@@ -1,0 +1,104 @@
+name: Build and Deploy Cooptalite Backend PROD
+
+on:
+  push:
+    branches:
+      - prod
+
+concurrency:
+  group: cooptalite-backend-dev
+  cancel-in-progress: true
+
+jobs:
+  build-test-deploy:
+    runs-on: ubuntu-22.04
+    name: Build, Test and Deploy NestJS Backend DEV
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Prepare deployment archive
+        run: |
+          tar \
+            --exclude='.git' \
+            --exclude='node_modules' \
+            --exclude='dist' \
+            --exclude='.github' \
+            --exclude='backend-release.tar.gz' \
+            -czf backend-release.tar.gz . || true
+
+      - name: Upload project to server
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: 5.250.189.23
+          username: root
+          password: ${{ secrets.PROD_SERVER_PASSWORD }}
+          port: 22
+          source: "backend-release.tar.gz"
+          target: "/var/www"
+
+      - name: Deploy and restart with PM2
+        uses: appleboy/ssh-action@v0.1.7
+        with:
+          host: 5.250.189.23
+          username: root
+          password: ${{ secrets.PROD_SERVER_PASSWORD }}
+          port: 22
+          script: |
+            set -e
+
+            APP_ROOT="/var/www"
+            APP_DIR="/var/www/cooptalite-api-prod"
+            UPLOADS_DIR="/var/www/uploads"
+            RELEASE_ARCHIVE="/var/www/backend-release.tar.gz"
+
+            echo "Ensuring required directories exist..."
+            mkdir -p "$APP_DIR"
+            mkdir -p "$UPLOADS_DIR"
+            mkdir -p "$APP_DIR/src"
+
+            echo "Cleaning app directory safely..."
+            find "$APP_DIR" -mindepth 1 -maxdepth 1 \
+              -exec rm -rf {} +
+
+            echo "Extracting new release..."
+            tar -xzf "$RELEASE_ARCHIVE" -C "$APP_DIR"
+            rm -f "$RELEASE_ARCHIVE"
+
+            echo "Copying protected runtime files..."
+            cp /var/www/main.ts /var/www/cooptalite-api-prod/src/main.ts
+            cp /var/www/.env /var/www/cooptalite-api-prod/.env
+
+            echo "Installing dependencies..."
+            cd "$APP_DIR"
+            npm install
+
+            echo "Building NestJS app..."
+            npm run build
+
+            echo "Checking build output..."
+            if [ ! -f "$APP_DIR/dist/main.js" ]; then
+              echo "Build failed: dist/main.js not found"
+              exit 1
+            fi
+
+            echo "Restarting PM2 process..."
+            pm2 delete cooptalite-api-prod || true
+            pm2 start "$APP_DIR/dist/main.js" \
+              --name cooptalite-api-prod \
+              --node-args="--max-old-space-size=1024" \
+              --max-memory-restart 7000M \
+              --exp-backoff-restart-delay 2000 \
+              -i max
+
+            pm2 save
+            pm2 status

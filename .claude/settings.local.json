@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\);const p=JSON.parse\\(d\\);console.log\\(p.name,p.version\\)\")",
+      "Bash(node -e \"const p=require\\('c:/My Projects/Cooptalite-Back-End/package.json'\\); console.log\\('jsonwebtoken:', p.dependencies?.jsonwebtoken || p.devDependencies?.jsonwebtoken || 'not found'\\)\")"
+    ]
+  }
+}

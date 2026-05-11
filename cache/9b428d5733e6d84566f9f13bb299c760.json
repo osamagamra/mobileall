@@ -1,0 +1,11 @@
+{
+  "timestamp": 1750686539.9554236,
+  "result": {
+    "date": "2025-04-28",
+    "invoiceNumber": "FAC-2025-04-001",
+    "totalTTC": 13190.4,
+    "description": "Prestation de service de 20 jours par Zakaria Bennasser, incluant 58 tickets d'astreinte et intervention supplémentaire.",
+    "type": "Autres",
+    "_model_used": "deepseek-r1-distill-llama-70b"
+  }
+}

@@ -1,0 +1,533 @@
+{"context":"NestFactory","level":"info","message":"Starting Nest application...","timestamp":"2023-08-22T08:11:17.667Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:17.751Z"}
+{"context":"InstanceLoader","level":"info","message":"SocketModule dependencies initialized","timestamp":"2023-08-22T08:11:17.752Z"}
+{"context":"InstanceLoader","level":"info","message":"PassportModule dependencies initialized","timestamp":"2023-08-22T08:11:17.752Z"}
+{"context":"InstanceLoader","level":"info","message":"KafkaModule dependencies initialized","timestamp":"2023-08-22T08:11:17.752Z"}
+{"context":"InstanceLoader","level":"info","message":"JwtModule dependencies initialized","timestamp":"2023-08-22T08:11:17.753Z"}
+{"context":"InstanceLoader","level":"info","message":"ServeStaticModule dependencies initialized","timestamp":"2023-08-22T08:11:17.754Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseCoreModule dependencies initialized","timestamp":"2023-08-22T08:11:18.438Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.465Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.466Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.466Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.467Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.468Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.468Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.469Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.469Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.469Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.470Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.470Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.471Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.471Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.472Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.472Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.473Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.473Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.474Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.474Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.474Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.474Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.475Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.475Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.475Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.475Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.476Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.476Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.476Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.477Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.477Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.478Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.478Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.478Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.479Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.479Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.479Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.479Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.480Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.480Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.480Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.480Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.481Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.481Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.481Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.482Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.482Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.482Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.483Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.483Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.483Z"}
+{"context":"InstanceLoader","level":"info","message":"MongooseModule dependencies initialized","timestamp":"2023-08-22T08:11:18.484Z"}
+{"context":"InstanceLoader","level":"info","message":"IpInfoDataModule dependencies initialized","timestamp":"2023-08-22T08:11:18.493Z"}
+{"context":"InstanceLoader","level":"info","message":"NavBookMarksModule dependencies initialized","timestamp":"2023-08-22T08:11:18.499Z"}
+{"context":"InstanceLoader","level":"info","message":"GlobalVarModule dependencies initialized","timestamp":"2023-08-22T08:11:18.500Z"}
+{"context":"InstanceLoader","level":"info","message":"AbilityModule dependencies initialized","timestamp":"2023-08-22T08:11:18.500Z"}
+{"context":"InstanceLoader","level":"info","message":"ParListModule dependencies initialized","timestamp":"2023-08-22T08:11:18.501Z"}
+{"context":"InstanceLoader","level":"info","message":"CRAConfigModule dependencies initialized","timestamp":"2023-08-22T08:11:18.501Z"}
+{"context":"InstanceLoader","level":"info","message":"FlowModule dependencies initialized","timestamp":"2023-08-22T08:11:18.501Z"}
+{"context":"InstanceLoader","level":"info","message":"CooptEngineSettingsModule dependencies initialized","timestamp":"2023-08-22T08:11:18.502Z"}
+{"context":"InstanceLoader","level":"info","message":"PersonalcalanderModule dependencies initialized","timestamp":"2023-08-22T08:11:18.502Z"}
+{"context":"InstanceLoader","level":"info","message":"RecSystemModule dependencies initialized","timestamp":"2023-08-22T08:11:18.502Z"}
+{"context":"InstanceLoader","level":"info","message":"TodoModule dependencies initialized","timestamp":"2023-08-22T08:11:18.502Z"}
+{"context":"InstanceLoader","level":"info","message":"ApplicationFlowModule dependencies initialized","timestamp":"2023-08-22T08:11:18.502Z"}
+{"context":"InstanceLoader","level":"info","message":"InvoiceSettingsModule dependencies initialized","timestamp":"2023-08-22T08:11:18.503Z"}
+{"context":"InstanceLoader","level":"info","message":"ExtarctionModule dependencies initialized","timestamp":"2023-08-22T08:11:18.503Z"}
+{"context":"InstanceLoader","level":"info","message":"feedBackModule dependencies initialized","timestamp":"2023-08-22T08:11:18.503Z"}
+{"context":"InstanceLoader","level":"info","message":"CommentModule dependencies initialized","timestamp":"2023-08-22T08:11:18.503Z"}
+{"context":"InstanceLoader","level":"info","message":"ParRoleModule dependencies initialized","timestamp":"2023-08-22T08:11:18.504Z"}
+{"context":"InstanceLoader","level":"info","message":"OfferModule dependencies initialized","timestamp":"2023-08-22T08:11:18.505Z"}
+{"context":"InstanceLoader","level":"info","message":"CommentModule dependencies initialized","timestamp":"2023-08-22T08:11:18.505Z"}
+{"context":"InstanceLoader","level":"info","message":"InterviewModule dependencies initialized","timestamp":"2023-08-22T08:11:18.506Z"}
+{"context":"InstanceLoader","level":"info","message":"EmailModule dependencies initialized","timestamp":"2023-08-22T08:11:18.506Z"}
+{"context":"InstanceLoader","level":"info","message":"EventModule dependencies initialized","timestamp":"2023-08-22T08:11:18.506Z"}
+{"context":"InstanceLoader","level":"info","message":"CvtechModule dependencies initialized","timestamp":"2023-08-22T08:11:18.506Z"}
+{"context":"InstanceLoader","level":"info","message":"PaymentModule dependencies initialized","timestamp":"2023-08-22T08:11:18.507Z"}
+{"context":"InstanceLoader","level":"info","message":"ChatsModule dependencies initialized","timestamp":"2023-08-22T08:11:18.507Z"}
+{"context":"InstanceLoader","level":"info","message":"MyCvtechModule dependencies initialized","timestamp":"2023-08-22T08:11:18.507Z"}
+{"context":"InstanceLoader","level":"info","message":"BaremeKMModule dependencies initialized","timestamp":"2023-08-22T08:11:18.508Z"}
+{"context":"InstanceLoader","level":"info","message":"NoteFraisModule dependencies initialized","timestamp":"2023-08-22T08:11:18.508Z"}
+{"context":"InstanceLoader","level":"info","message":"CooptTreeModule dependencies initialized","timestamp":"2023-08-22T08:11:18.509Z"}
+{"context":"InstanceLoader","level":"info","message":"UserflowModule dependencies initialized","timestamp":"2023-08-22T08:11:18.510Z"}
+{"context":"InstanceLoader","level":"info","message":"ApplicationUserflowModule dependencies initialized","timestamp":"2023-08-22T08:11:18.511Z"}
+{"context":"InstanceLoader","level":"info","message":"SearchNavBarModule dependencies initialized","timestamp":"2023-08-22T08:11:18.513Z"}
+{"context":"InstanceLoader","level":"info","message":"CompanyModule dependencies initialized","timestamp":"2023-08-22T08:11:18.514Z"}
+{"context":"InstanceLoader","level":"info","message":"ActualiteModule dependencies initialized","timestamp":"2023-08-22T08:11:18.515Z"}
+{"context":"InstanceLoader","level":"info","message":"postesModule dependencies initialized","timestamp":"2023-08-22T08:11:18.516Z"}
+{"context":"InstanceLoader","level":"info","message":"UserModule dependencies initialized","timestamp":"2023-08-22T08:11:18.518Z"}
+{"context":"InstanceLoader","level":"info","message":"CRAModule dependencies initialized","timestamp":"2023-08-22T08:11:18.519Z"}
+{"context":"InstanceLoader","level":"info","message":"EndOfOfferProcessModule dependencies initialized","timestamp":"2023-08-22T08:11:18.519Z"}
+{"context":"InstanceLoader","level":"info","message":"InvoiceModule dependencies initialized","timestamp":"2023-08-22T08:11:18.520Z"}
+{"context":"InstanceLoader","level":"info","message":"VariableDePaieModule dependencies initialized","timestamp":"2023-08-22T08:11:18.520Z"}
+{"context":"InstanceLoader","level":"info","message":"variableDePaieConfigModule dependencies initialized","timestamp":"2023-08-22T08:11:18.521Z"}
+{"context":"InstanceLoader","level":"info","message":"notifConfigModule dependencies initialized","timestamp":"2023-08-22T08:11:18.521Z"}
+{"context":"InstanceLoader","level":"info","message":"ApplicationModule dependencies initialized","timestamp":"2023-08-22T08:11:18.522Z"}
+{"context":"InstanceLoader","level":"info","message":"RGPDModule dependencies initialized","timestamp":"2023-08-22T08:11:18.522Z"}
+{"context":"InstanceLoader","level":"info","message":"CooptationModule dependencies initialized","timestamp":"2023-08-22T08:11:18.523Z"}
+{"context":"InstanceLoader","level":"info","message":"NotificationModule dependencies initialized","timestamp":"2023-08-22T08:11:18.524Z"}
+{"context":"InstanceLoader","level":"info","message":"AuthModule dependencies initialized","timestamp":"2023-08-22T08:11:18.525Z"}
+{"context":"InstanceLoader","level":"info","message":"CagnotteModule dependencies initialized","timestamp":"2023-08-22T08:11:18.525Z"}
+{"context":"InstanceLoader","level":"info","message":"CompteResModule dependencies initialized","timestamp":"2023-08-22T08:11:18.526Z"}
+{"context":"InstanceLoader","level":"info","message":"CooptEngineModule dependencies initialized","timestamp":"2023-08-22T08:11:18.526Z"}
+{"context":"InstanceLoader","level":"info","message":"AppModule dependencies initialized","timestamp":"2023-08-22T08:11:18.528Z"}
+{"context":"WebSocketsController","level":"info","message":"SocketGateway subscribed to the \"chat\" message","timestamp":"2023-08-22T08:11:18.541Z"}
+{"context":"RoutesResolver","level":"info","message":"AppController {/}:","timestamp":"2023-08-22T08:11:18.545Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/upload/:filename, GET} route","timestamp":"2023-08-22T08:11:18.548Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/upload/:filename, DELETE} route","timestamp":"2023-08-22T08:11:18.549Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/upload, POST} route","timestamp":"2023-08-22T08:11:18.550Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/upload/multiple, POST} route","timestamp":"2023-08-22T08:11:18.550Z"}
+{"context":"RoutesResolver","level":"info","message":"UserController {/api/user}:","timestamp":"2023-08-22T08:11:18.551Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/update/TJM/:id/:TJM, PUT} route","timestamp":"2023-08-22T08:11:18.552Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/leadBord, GET} route","timestamp":"2023-08-22T08:11:18.553Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/score/all, GET} route","timestamp":"2023-08-22T08:11:18.553Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/update/firstLogin/:id, PUT} route","timestamp":"2023-08-22T08:11:18.554Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/myprofile/:id, PUT} route","timestamp":"2023-08-22T08:11:18.555Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/MyScore/:id, GET} route","timestamp":"2023-08-22T08:11:18.555Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/updateCooptation/status/:memberId/:cooptationId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.556Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/email, POST} route","timestamp":"2023-08-22T08:11:18.557Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/add/users, POST} route","timestamp":"2023-08-22T08:11:18.558Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/update/:id, PUT} route","timestamp":"2023-08-22T08:11:18.558Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/update/member/:id/:cooptationId, PUT} route","timestamp":"2023-08-22T08:11:18.559Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/activate/:id, PUT} route","timestamp":"2023-08-22T08:11:18.559Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/request/:id/:type, POST} route","timestamp":"2023-08-22T08:11:18.560Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/deactivate/:id, PUT} route","timestamp":"2023-08-22T08:11:18.561Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/endOffer/:userId/:endOffer, PUT} route","timestamp":"2023-08-22T08:11:18.561Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/reset/password, PUT} route","timestamp":"2023-08-22T08:11:18.562Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/reset/mypassword/:id, PUT} route","timestamp":"2023-08-22T08:11:18.563Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/admin/update/password, PUT} route","timestamp":"2023-08-22T08:11:18.563Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.563Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/role, GET} route","timestamp":"2023-08-22T08:11:18.564Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user, GET} route","timestamp":"2023-08-22T08:11:18.565Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/:id, GET} route","timestamp":"2023-08-22T08:11:18.565Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/user/isOnline/:userId/:val, PUT} route","timestamp":"2023-08-22T08:11:18.566Z"}
+{"context":"RoutesResolver","level":"info","message":"parRolesController {/api/parroles}:","timestamp":"2023-08-22T08:11:18.566Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parroles, POST} route","timestamp":"2023-08-22T08:11:18.566Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parroles, GET} route","timestamp":"2023-08-22T08:11:18.567Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parroles/:name, PUT} route","timestamp":"2023-08-22T08:11:18.567Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parroles/:name, GET} route","timestamp":"2023-08-22T08:11:18.567Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parroles/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.567Z"}
+{"context":"RoutesResolver","level":"info","message":"AuthController {/api/auth}:","timestamp":"2023-08-22T08:11:18.568Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/register, POST} route","timestamp":"2023-08-22T08:11:18.568Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/genToken, POST} route","timestamp":"2023-08-22T08:11:18.568Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/register/candidat/:cooptationId/:id/:trustrate/:offerid/:primeProfile, POST} route","timestamp":"2023-08-22T08:11:18.569Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/login, POST} route","timestamp":"2023-08-22T08:11:18.570Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/candidat, GET} route","timestamp":"2023-08-22T08:11:18.570Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/member, GET} route","timestamp":"2023-08-22T08:11:18.570Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/auth/admin, GET} route","timestamp":"2023-08-22T08:11:18.571Z"}
+{"context":"RoutesResolver","level":"info","message":"OfferController {/api/offers}:","timestamp":"2023-08-22T08:11:18.571Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/addoffer, POST} route","timestamp":"2023-08-22T08:11:18.571Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/offer/:id, PUT} route","timestamp":"2023-08-22T08:11:18.572Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/offer/:id/:userId, PUT} route","timestamp":"2023-08-22T08:11:18.572Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/offer/status/:id/:status, PUT} route","timestamp":"2023-08-22T08:11:18.573Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/delete/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.573Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers, GET} route","timestamp":"2023-08-22T08:11:18.574Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/:cat, GET} route","timestamp":"2023-08-22T08:11:18.574Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/company/:companyId, GET} route","timestamp":"2023-08-22T08:11:18.574Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/offer/:id, GET} route","timestamp":"2023-08-22T08:11:18.575Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/offers/backup, POST} route","timestamp":"2023-08-22T08:11:18.575Z"}
+{"context":"RoutesResolver","level":"info","message":"ActualiteController {/api/actualite}:","timestamp":"2023-08-22T08:11:18.576Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite, POST} route","timestamp":"2023-08-22T08:11:18.576Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/comment/:id, POST} route","timestamp":"2023-08-22T08:11:18.577Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/comment/reply/:idcom, POST} route","timestamp":"2023-08-22T08:11:18.577Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/comment/:idact/:idcom, DELETE} route","timestamp":"2023-08-22T08:11:18.577Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite, GET} route","timestamp":"2023-08-22T08:11:18.578Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/valid, GET} route","timestamp":"2023-08-22T08:11:18.578Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/:id, PUT} route","timestamp":"2023-08-22T08:11:18.578Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/favorite/:id, PUT} route","timestamp":"2023-08-22T08:11:18.579Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/title/:title, GET} route","timestamp":"2023-08-22T08:11:18.579Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/:id, GET} route","timestamp":"2023-08-22T08:11:18.580Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/actualite/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.580Z"}
+{"context":"RoutesResolver","level":"info","message":"commentsController {/api/comments}:","timestamp":"2023-08-22T08:11:18.581Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/comments, POST} route","timestamp":"2023-08-22T08:11:18.581Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/comments/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.581Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/comments, GET} route","timestamp":"2023-08-22T08:11:18.582Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/comments/:id, PUT} route","timestamp":"2023-08-22T08:11:18.582Z"}
+{"context":"RoutesResolver","level":"info","message":"InterviewController {/api/interview}:","timestamp":"2023-08-22T08:11:18.582Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/addinterview, POST} route","timestamp":"2023-08-22T08:11:18.583Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview, GET} route","timestamp":"2023-08-22T08:11:18.583Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/UpdateInterview/:id, PUT} route","timestamp":"2023-08-22T08:11:18.584Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/UpdateInterview/:id/:status, PUT} route","timestamp":"2023-08-22T08:11:18.584Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/delete/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.585Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/interview/:id, GET} route","timestamp":"2023-08-22T08:11:18.585Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/interview/interviewcandidat/:userid, GET} route","timestamp":"2023-08-22T08:11:18.585Z"}
+{"context":"RoutesResolver","level":"info","message":"abilityController {/api/ability}:","timestamp":"2023-08-22T08:11:18.586Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability, POST} route","timestamp":"2023-08-22T08:11:18.586Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.587Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability, GET} route","timestamp":"2023-08-22T08:11:18.587Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability/active, GET} route","timestamp":"2023-08-22T08:11:18.587Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability/:id, PUT} route","timestamp":"2023-08-22T08:11:18.588Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/ability/deleteAll/:subject, DELETE} route","timestamp":"2023-08-22T08:11:18.588Z"}
+{"context":"RoutesResolver","level":"info","message":"InterviewController {/api/email}:","timestamp":"2023-08-22T08:11:18.589Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email, POST} route","timestamp":"2023-08-22T08:11:18.589Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/addreplay/:id, POST} route","timestamp":"2023-08-22T08:11:18.590Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email, GET} route","timestamp":"2023-08-22T08:11:18.590Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/:id, GET} route","timestamp":"2023-08-22T08:11:18.591Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/sent/:email, GET} route","timestamp":"2023-08-22T08:11:18.591Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/my/:email, GET} route","timestamp":"2023-08-22T08:11:18.592Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/:id, PUT} route","timestamp":"2023-08-22T08:11:18.592Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/label/:id, PUT} route","timestamp":"2023-08-22T08:11:18.593Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/update/email/status, PUT} route","timestamp":"2023-08-22T08:11:18.593Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/update/Label/:label, PUT} route","timestamp":"2023-08-22T08:11:18.594Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/delete/all, DELETE} route","timestamp":"2023-08-22T08:11:18.595Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.596Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/add/config/mail, POST} route","timestamp":"2023-08-22T08:11:18.596Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/delete/config/mail/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.597Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/update/config/mail/:_id, PUT} route","timestamp":"2023-08-22T08:11:18.597Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/get/config/mail/:id, GET} route","timestamp":"2023-08-22T08:11:18.598Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/get/config/mail, GET} route","timestamp":"2023-08-22T08:11:18.598Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/get/config/mail/name/:name, GET} route","timestamp":"2023-08-22T08:11:18.599Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/email/backup, POST} route","timestamp":"2023-08-22T08:11:18.599Z"}
+{"context":"RoutesResolver","level":"info","message":"EventController {/api/event}:","timestamp":"2023-08-22T08:11:18.599Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event, POST} route","timestamp":"2023-08-22T08:11:18.600Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event/:id, PUT} route","timestamp":"2023-08-22T08:11:18.600Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.601Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event/title/:title, GET} route","timestamp":"2023-08-22T08:11:18.601Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event/event, GET} route","timestamp":"2023-08-22T08:11:18.601Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event, GET} route","timestamp":"2023-08-22T08:11:18.602Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/event/:id, GET} route","timestamp":"2023-08-22T08:11:18.602Z"}
+{"context":"RoutesResolver","level":"info","message":"CompanyController {/api/company}:","timestamp":"2023-08-22T08:11:18.602Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company, POST} route","timestamp":"2023-08-22T08:11:18.603Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company/:id, PUT} route","timestamp":"2023-08-22T08:11:18.603Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.604Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company/name/:name, GET} route","timestamp":"2023-08-22T08:11:18.604Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company, GET} route","timestamp":"2023-08-22T08:11:18.604Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company/:id, GET} route","timestamp":"2023-08-22T08:11:18.605Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/company/backup, POST} route","timestamp":"2023-08-22T08:11:18.606Z"}
+{"context":"RoutesResolver","level":"info","message":"ParListController {/api/parlist}:","timestamp":"2023-08-22T08:11:18.606Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist, POST} route","timestamp":"2023-08-22T08:11:18.606Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist, GET} route","timestamp":"2023-08-22T08:11:18.607Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist/:id, PUT} route","timestamp":"2023-08-22T08:11:18.607Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist/:parcode, GET} route","timestamp":"2023-08-22T08:11:18.608Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.608Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/parlist/backup, POST} route","timestamp":"2023-08-22T08:11:18.608Z"}
+{"context":"RoutesResolver","level":"info","message":"CooptationController {/api/cooptation}:","timestamp":"2023-08-22T08:11:18.609Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation, POST} route","timestamp":"2023-08-22T08:11:18.609Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/DELETE, DELETE} route","timestamp":"2023-08-22T08:11:18.609Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/:id/:memberId, DELETE} route","timestamp":"2023-08-22T08:11:18.610Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/:id, GET} route","timestamp":"2023-08-22T08:11:18.611Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/mycooptaion/:id, GET} route","timestamp":"2023-08-22T08:11:18.611Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/coopt/:id, GET} route","timestamp":"2023-08-22T08:11:18.612Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/application/coopt/:id/:status, GET} route","timestamp":"2023-08-22T08:11:18.612Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/application/coopt/:coopId/:offerId/:userId/:memberId/:TJM/:offerPrime, POST} route","timestamp":"2023-08-22T08:11:18.613Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation, GET} route","timestamp":"2023-08-22T08:11:18.614Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/coop/:id, GET} route","timestamp":"2023-08-22T08:11:18.614Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/:id, PUT} route","timestamp":"2023-08-22T08:11:18.614Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/:id/prime/:prime, PUT} route","timestamp":"2023-08-22T08:11:18.615Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/:id/:task, PUT} route","timestamp":"2023-08-22T08:11:18.615Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cooptation/status/:id/:status, PUT} route","timestamp":"2023-08-22T08:11:18.616Z"}
+{"context":"RoutesResolver","level":"info","message":"CRAController {/api/cra}:","timestamp":"2023-08-22T08:11:18.616Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra, POST} route","timestamp":"2023-08-22T08:11:18.617Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra, GET} route","timestamp":"2023-08-22T08:11:18.617Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/all/:userid, GET} route","timestamp":"2023-08-22T08:11:18.618Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/:id, PUT} route","timestamp":"2023-08-22T08:11:18.618Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/status/:id/:status, PUT} route","timestamp":"2023-08-22T08:11:18.618Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/invoice/:id/:invoice, PUT} route","timestamp":"2023-08-22T08:11:18.619Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/request/:id, PUT} route","timestamp":"2023-08-22T08:11:18.619Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/:userId, GET} route","timestamp":"2023-08-22T08:11:18.619Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/current/:userId, GET} route","timestamp":"2023-08-22T08:11:18.620Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/current/:userId/:month, GET} route","timestamp":"2023-08-22T08:11:18.620Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cra/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.621Z"}
+{"context":"RoutesResolver","level":"info","message":"craConfigController {/api/craconfig}:","timestamp":"2023-08-22T08:11:18.621Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig, POST} route","timestamp":"2023-08-22T08:11:18.621Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig, GET} route","timestamp":"2023-08-22T08:11:18.622Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig/:id, PUT} route","timestamp":"2023-08-22T08:11:18.622Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig/:userid, GET} route","timestamp":"2023-08-22T08:11:18.623Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.623Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/craconfig/backup, POST} route","timestamp":"2023-08-22T08:11:18.623Z"}
+{"context":"RoutesResolver","level":"info","message":"searchbarController {/api/searchbar}:","timestamp":"2023-08-22T08:11:18.624Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/addsearchbar, POST} route","timestamp":"2023-08-22T08:11:18.624Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar, GET} route","timestamp":"2023-08-22T08:11:18.624Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/delete/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.625Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/UpDateSearchNavBarByTitle/:id/:title, PUT} route","timestamp":"2023-08-22T08:11:18.625Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/deletebyTitle/:id/:title, DELETE} route","timestamp":"2023-08-22T08:11:18.626Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/addsearchbarOBJ/:id, POST} route","timestamp":"2023-08-22T08:11:18.626Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/searchbar/getfilterbypages, GET} route","timestamp":"2023-08-22T08:11:18.627Z"}
+{"context":"RoutesResolver","level":"info","message":"NavBookMarksController {/api/favorite}:","timestamp":"2023-08-22T08:11:18.627Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/favorite, POST} route","timestamp":"2023-08-22T08:11:18.628Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/favorite/:userId, GET} route","timestamp":"2023-08-22T08:11:18.628Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/favorite/delete/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.629Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/favorite, GET} route","timestamp":"2023-08-22T08:11:18.632Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/favorite/:id, POST} route","timestamp":"2023-08-22T08:11:18.633Z"}
+{"context":"RoutesResolver","level":"info","message":"CvtechController {/api/cvtech}:","timestamp":"2023-08-22T08:11:18.633Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech, POST} route","timestamp":"2023-08-22T08:11:18.634Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/:id, PUT} route","timestamp":"2023-08-22T08:11:18.634Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.634Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech, GET} route","timestamp":"2023-08-22T08:11:18.635Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/offer/:id, GET} route","timestamp":"2023-08-22T08:11:18.635Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/:id, GET} route","timestamp":"2023-08-22T08:11:18.635Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/normalize/:cvname, GET} route","timestamp":"2023-08-22T08:11:18.636Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cvtech/status/:id/:status, PUT} route","timestamp":"2023-08-22T08:11:18.636Z"}
+{"context":"RoutesResolver","level":"info","message":"FlowController {/api/flow}:","timestamp":"2023-08-22T08:11:18.636Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow, POST} route","timestamp":"2023-08-22T08:11:18.637Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow/:id, PUT} route","timestamp":"2023-08-22T08:11:18.637Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.637Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow, GET} route","timestamp":"2023-08-22T08:11:18.638Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow/:id, GET} route","timestamp":"2023-08-22T08:11:18.638Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow/company/:companyId, GET} route","timestamp":"2023-08-22T08:11:18.639Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/flow/backup, POST} route","timestamp":"2023-08-22T08:11:18.639Z"}
+{"context":"RoutesResolver","level":"info","message":"UserflowController {/api/userflow}:","timestamp":"2023-08-22T08:11:18.640Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow, POST} route","timestamp":"2023-08-22T08:11:18.640Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/:id, PUT} route","timestamp":"2023-08-22T08:11:18.641Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/run/:cooptationId/:taskname/:order, PUT} route","timestamp":"2023-08-22T08:11:18.641Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.641Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow, GET} route","timestamp":"2023-08-22T08:11:18.642Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/addCompany/:companyId/:userId/:cooptationId, POST} route","timestamp":"2023-08-22T08:11:18.642Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/:id, GET} route","timestamp":"2023-08-22T08:11:18.643Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/company/:companyId, GET} route","timestamp":"2023-08-22T08:11:18.644Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/coopt/:cooptId, GET} route","timestamp":"2023-08-22T08:11:18.644Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/userflow/user/:userId, GET} route","timestamp":"2023-08-22T08:11:18.645Z"}
+{"context":"RoutesResolver","level":"info","message":"CooptEngineController {/api/coopt-engine}:","timestamp":"2023-08-22T08:11:18.645Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/user/standby/:userId, POST} route","timestamp":"2023-08-22T08:11:18.645Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/user/endStandBy/:userId, POST} route","timestamp":"2023-08-22T08:11:18.646Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/run/endofprocess/:userId, POST} route","timestamp":"2023-08-22T08:11:18.646Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/delete/:userId, DELETE} route","timestamp":"2023-08-22T08:11:18.646Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/update/:userId/:newParentId, POST} route","timestamp":"2023-08-22T08:11:18.647Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/:userId/:adminId, DELETE} route","timestamp":"2023-08-22T08:11:18.647Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine, POST} route","timestamp":"2023-08-22T08:11:18.648Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine, GET} route","timestamp":"2023-08-22T08:11:18.648Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/:userId/:type, GET} route","timestamp":"2023-08-22T08:11:18.649Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine/find/cagnotte/:userId, GET} route","timestamp":"2023-08-22T08:11:18.649Z"}
+{"context":"RoutesResolver","level":"info","message":"EndOfOfferProcessController {/api/endOfOfferProcess}:","timestamp":"2023-08-22T08:11:18.649Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess, POST} route","timestamp":"2023-08-22T08:11:18.650Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess/Admin, POST} route","timestamp":"2023-08-22T08:11:18.650Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess/:userId, GET} route","timestamp":"2023-08-22T08:11:18.650Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess/valid/:userId, GET} route","timestamp":"2023-08-22T08:11:18.650Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess/:userId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.651Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/endOfOfferProcess, GET} route","timestamp":"2023-08-22T08:11:18.651Z"}
+{"context":"RoutesResolver","level":"info","message":"CagnotteController {/api/cagnotte}:","timestamp":"2023-08-22T08:11:18.651Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/:userId/:month, PUT} route","timestamp":"2023-08-22T08:11:18.651Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/:userId/:month/:status, PUT} route","timestamp":"2023-08-22T08:11:18.652Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/prime/cagnotte/:userId/:month, PUT} route","timestamp":"2023-08-22T08:11:18.652Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/:userId/:month, GET} route","timestamp":"2023-08-22T08:11:18.652Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/KPI/user/:userId, GET} route","timestamp":"2023-08-22T08:11:18.652Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/KPI/user/:userId/:month, GET} route","timestamp":"2023-08-22T08:11:18.653Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte/admin/list/:month, GET} route","timestamp":"2023-08-22T08:11:18.653Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/cagnotte, GET} route","timestamp":"2023-08-22T08:11:18.654Z"}
+{"context":"RoutesResolver","level":"info","message":"CooptEngineSettingsController {/api/coopt-engine-settings}:","timestamp":"2023-08-22T08:11:18.654Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings, POST} route","timestamp":"2023-08-22T08:11:18.654Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings, GET} route","timestamp":"2023-08-22T08:11:18.655Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings/:id, GET} route","timestamp":"2023-08-22T08:11:18.655Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings/valid, GET} route","timestamp":"2023-08-22T08:11:18.656Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings/:id, PUT} route","timestamp":"2023-08-22T08:11:18.656Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.657Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-engine-settings/backup, POST} route","timestamp":"2023-08-22T08:11:18.657Z"}
+{"context":"RoutesResolver","level":"info","message":"PersonalcalanderController {/api/personalcalender}:","timestamp":"2023-08-22T08:11:18.658Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/personalcalender, POST} route","timestamp":"2023-08-22T08:11:18.658Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/personalcalender, GET} route","timestamp":"2023-08-22T08:11:18.659Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/personalcalender/:id, PUT} route","timestamp":"2023-08-22T08:11:18.659Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/personalcalender/:userId, GET} route","timestamp":"2023-08-22T08:11:18.660Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/personalcalender/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.660Z"}
+{"context":"RoutesResolver","level":"info","message":"PaymentController {/api/payment}:","timestamp":"2023-08-22T08:11:18.661Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment, POST} route","timestamp":"2023-08-22T08:11:18.661Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment, GET} route","timestamp":"2023-08-22T08:11:18.661Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment/my/:id, GET} route","timestamp":"2023-08-22T08:11:18.662Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment/:id/status/:status/:updatedBy, PUT} route","timestamp":"2023-08-22T08:11:18.662Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment/:id, PUT} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment/:id, GET} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/payment/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RoutesResolver","level":"info","message":"CooptTreeController {/api/coopt-tree}:","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-tree/:userId, DELETE} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-tree, POST} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-tree/delete/:userId, DELETE} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-tree/update/:userId/:newParentId, POST} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/coopt-tree/:type/:userId, GET} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RoutesResolver","level":"info","message":"InvoiceController {/api/invoice}:","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice, POST} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice/:id, PUT} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice, GET} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice/:id, GET} route","timestamp":"2023-08-22T08:11:18.701Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoice/bymonth/:month, GET} route","timestamp":"2023-08-22T08:11:18.702Z"}
+{"context":"RoutesResolver","level":"info","message":"RecSystemController {/api/recSystem}:","timestamp":"2023-08-22T08:11:18.702Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/recSystem, POST} route","timestamp":"2023-08-22T08:11:18.702Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/recSystem/:userId, GET} route","timestamp":"2023-08-22T08:11:18.703Z"}
+{"context":"RoutesResolver","level":"info","message":"CompteResController {/api/compteresultat}:","timestamp":"2023-08-22T08:11:18.703Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/add/manual, POST} route","timestamp":"2023-08-22T08:11:18.703Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/add/uploadauto, POST} route","timestamp":"2023-08-22T08:11:18.703Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/edit/recalculate/:matricule/:month, PUT} route","timestamp":"2023-08-22T08:11:18.704Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/edit/:matricule/:month, PUT} route","timestamp":"2023-08-22T08:11:18.704Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/month/:month, GET} route","timestamp":"2023-08-22T08:11:18.704Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/:id, GET} route","timestamp":"2023-08-22T08:11:18.705Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/user/:mat/:month, GET} route","timestamp":"2023-08-22T08:11:18.705Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/statistic/user/:mat, GET} route","timestamp":"2023-08-22T08:11:18.705Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat, GET} route","timestamp":"2023-08-22T08:11:18.706Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/backup, POST} route","timestamp":"2023-08-22T08:11:18.706Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/compteresultat/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.706Z"}
+{"context":"RoutesResolver","level":"info","message":"VariableDePaieController {/api/VariableDePaie}:","timestamp":"2023-08-22T08:11:18.706Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie, POST} route","timestamp":"2023-08-22T08:11:18.707Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.707Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie, GET} route","timestamp":"2023-08-22T08:11:18.707Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/:id, GET} route","timestamp":"2023-08-22T08:11:18.708Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/user/:id, GET} route","timestamp":"2023-08-22T08:11:18.708Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/user/:id/:month, GET} route","timestamp":"2023-08-22T08:11:18.708Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/:id/:userId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.708Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/VariableDePaie/:id, PUT} route","timestamp":"2023-08-22T08:11:18.708Z"}
+{"context":"RoutesResolver","level":"info","message":"variableDePaieConfigController {/api/variableDePaieConfig}:","timestamp":"2023-08-22T08:11:18.709Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig, POST} route","timestamp":"2023-08-22T08:11:18.709Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig, GET} route","timestamp":"2023-08-22T08:11:18.709Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/:id, GET} route","timestamp":"2023-08-22T08:11:18.709Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/user/:id, GET} route","timestamp":"2023-08-22T08:11:18.709Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/:id/:userId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.710Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/:id, PUT} route","timestamp":"2023-08-22T08:11:18.710Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.710Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/variableDePaieConfig/backup, POST} route","timestamp":"2023-08-22T08:11:18.710Z"}
+{"context":"RoutesResolver","level":"info","message":"NotificationController {/api/notifcation}:","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId, POST} route","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId/:notifId, PUT} route","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId, PUT} route","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId/:notifId, DELETE} route","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId, DELETE} route","timestamp":"2023-08-22T08:11:18.711Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifcation/:userId, GET} route","timestamp":"2023-08-22T08:11:18.712Z"}
+{"context":"RoutesResolver","level":"info","message":"notifConfigController {/api/notifConfig}:","timestamp":"2023-08-22T08:11:18.712Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifConfig, GET} route","timestamp":"2023-08-22T08:11:18.712Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifConfig, POST} route","timestamp":"2023-08-22T08:11:18.712Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifConfig/:id, GET} route","timestamp":"2023-08-22T08:11:18.713Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/notifConfig/user/:id, GET} route","timestamp":"2023-08-22T08:11:18.713Z"}
+{"context":"RoutesResolver","level":"info","message":"ChatsController {/api/chats}:","timestamp":"2023-08-22T08:11:18.713Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/chats/:userId, POST} route","timestamp":"2023-08-22T08:11:18.713Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/chats/:userId/:targetUser, PUT} route","timestamp":"2023-08-22T08:11:18.714Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/chats/:userId, GET} route","timestamp":"2023-08-22T08:11:18.714Z"}
+{"context":"RoutesResolver","level":"info","message":"GlobalVarController {/api/globalVar}:","timestamp":"2023-08-22T08:11:18.714Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/globalVar, PUT} route","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/globalVar, GET} route","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/globalVar/:module, GET} route","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/globalVar/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/globalVar/backup, POST} route","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RoutesResolver","level":"info","message":"TodoController {/api/todo}:","timestamp":"2023-08-22T08:11:18.715Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/todo, POST} route","timestamp":"2023-08-22T08:11:18.716Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/todo, GET} route","timestamp":"2023-08-22T08:11:18.716Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/todo/:id, PUT} route","timestamp":"2023-08-22T08:11:18.716Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/todo/:userId, GET} route","timestamp":"2023-08-22T08:11:18.716Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/todo/:id/:taskId, DELETE} route","timestamp":"2023-08-22T08:11:18.716Z"}
+{"context":"RoutesResolver","level":"info","message":"ApplicationController {/api/application}:","timestamp":"2023-08-22T08:11:18.717Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application, POST} route","timestamp":"2023-08-22T08:11:18.717Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application/list, POST} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application, GET} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application/:id, GET} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application/company/:id, GET} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application/status/:id/:userId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/application/:id/:userId/:status, PUT} route","timestamp":"2023-08-22T08:11:18.718Z"}
+{"context":"RoutesResolver","level":"info","message":"ApplicationFlowController {/api/applicationflow}:","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow, POST} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow/:id, PUT} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow, GET} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow/:id, GET} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow/company/:companyId, GET} route","timestamp":"2023-08-22T08:11:18.719Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationflow/backup, POST} route","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RoutesResolver","level":"info","message":"ApplicationUserflowController {/api/applicationuserflow}:","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow, POST} route","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/:id, PUT} route","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/run/:applicationId/:taskname/:order, PUT} route","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.720Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow, GET} route","timestamp":"2023-08-22T08:11:18.721Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/addCompany/:companyId/:userId/:applicationId, POST} route","timestamp":"2023-08-22T08:11:18.721Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/:id, GET} route","timestamp":"2023-08-22T08:11:18.721Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/company/:companyId, GET} route","timestamp":"2023-08-22T08:11:18.721Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/coopt/:applicationId, GET} route","timestamp":"2023-08-22T08:11:18.721Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/applicationuserflow/user/:userId, GET} route","timestamp":"2023-08-22T08:11:18.722Z"}
+{"context":"RoutesResolver","level":"info","message":"InvoiceSettingsController {/api/invoicesettings}:","timestamp":"2023-08-22T08:11:18.722Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings, POST} route","timestamp":"2023-08-22T08:11:18.722Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings/:id, PUT} route","timestamp":"2023-08-22T08:11:18.722Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings, GET} route","timestamp":"2023-08-22T08:11:18.723Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings/enabled, GET} route","timestamp":"2023-08-22T08:11:18.723Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.723Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/invoicesettings/backup, POST} route","timestamp":"2023-08-22T08:11:18.723Z"}
+{"context":"RoutesResolver","level":"info","message":"ExtarctionController {/api/extarction}:","timestamp":"2023-08-22T08:11:18.724Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/extarction, POST} route","timestamp":"2023-08-22T08:11:18.724Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/extarction, GET} route","timestamp":"2023-08-22T08:11:18.724Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/extarction/:id, GET} route","timestamp":"2023-08-22T08:11:18.724Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/extarction/:id, PUT} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RoutesResolver","level":"info","message":"MyCvtechController {/api/MyCvtech}:","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/MyCvtech/:userId, POST} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/MyCvtech/:userId, GET} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/MyCvtech/:userId/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/MyCvtech/:id, GET} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RoutesResolver","level":"info","message":"feedBackController {/api/feedBack}:","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/feedBack/:userId, POST} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/feedBack/:userId, GET} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/feedBack/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/feedBack/:id, PUT} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/feedBack, GET} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RoutesResolver","level":"info","message":"RGPDController {/api/RGPD}:","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/RGPD, POST} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/RGPD, GET} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/RGPD/:id, PUT} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/RGPD/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/RGPD/backup, POST} route","timestamp":"2023-08-22T08:11:18.730Z"}
+{"context":"RoutesResolver","level":"info","message":"postesController {/api/postes}:","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes, POST} route","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/comment/:id, POST} route","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/comment/reply/:idcom, POST} route","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/comment/:idact/:idcom, DELETE} route","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes, GET} route","timestamp":"2023-08-22T08:11:18.731Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/valid, GET} route","timestamp":"2023-08-22T08:11:18.732Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/:id, PUT} route","timestamp":"2023-08-22T08:11:18.732Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/favorite/:id, PUT} route","timestamp":"2023-08-22T08:11:18.732Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/title/:title, GET} route","timestamp":"2023-08-22T08:11:18.732Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/:id, GET} route","timestamp":"2023-08-22T08:11:18.733Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postes/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.733Z"}
+{"context":"RoutesResolver","level":"info","message":"postesCommentsController {/api/postesComments}:","timestamp":"2023-08-22T08:11:18.733Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postesComments, POST} route","timestamp":"2023-08-22T08:11:18.733Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postesComments/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.734Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postesComments, GET} route","timestamp":"2023-08-22T08:11:18.734Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/postesComments/:id, PUT} route","timestamp":"2023-08-22T08:11:18.734Z"}
+{"context":"RoutesResolver","level":"info","message":"BaremeKMController {/api/BaremeKM}:","timestamp":"2023-08-22T08:11:18.734Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM, POST} route","timestamp":"2023-08-22T08:11:18.734Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/:id, PUT} route","timestamp":"2023-08-22T08:11:18.735Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.735Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/title/:title, GET} route","timestamp":"2023-08-22T08:11:18.735Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM, GET} route","timestamp":"2023-08-22T08:11:18.735Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/:id, GET} route","timestamp":"2023-08-22T08:11:18.735Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/valid/only, GET} route","timestamp":"2023-08-22T08:11:18.736Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/BaremeKM/backup, POST} route","timestamp":"2023-08-22T08:11:18.737Z"}
+{"context":"RoutesResolver","level":"info","message":"NoteFraisController {/api/NoteFrais}:","timestamp":"2023-08-22T08:11:18.737Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais, POST} route","timestamp":"2023-08-22T08:11:18.738Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais/:id, PUT} route","timestamp":"2023-08-22T08:11:18.738Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais/:id, DELETE} route","timestamp":"2023-08-22T08:11:18.738Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais/user/:userId, GET} route","timestamp":"2023-08-22T08:11:18.741Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais/user/latest/:userId, GET} route","timestamp":"2023-08-22T08:11:18.741Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais, GET} route","timestamp":"2023-08-22T08:11:18.742Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/NoteFrais/:id, GET} route","timestamp":"2023-08-22T08:11:18.742Z"}
+{"context":"RoutesResolver","level":"info","message":"IpInfoDataController {/api/IpInfoData}:","timestamp":"2023-08-22T08:11:18.742Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/IpInfoData, POST} route","timestamp":"2023-08-22T08:11:18.743Z"}
+{"context":"RouterExplorer","level":"info","message":"Mapped {/api/IpInfoData, GET} route","timestamp":"2023-08-22T08:11:18.743Z"}
+{"context":"NestApplication","level":"info","message":"Nest application successfully started","timestamp":"2023-08-22T08:11:18.743Z"}
